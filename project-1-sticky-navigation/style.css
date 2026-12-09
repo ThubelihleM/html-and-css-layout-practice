@@ -22,3 +22,120 @@ body {
   background-color: #f5f5f5;
   color: #222;
 }
+
+/* =============== Sticky Navigation ================= */
+.navbar {
+  position: sticky; /* Make it sticky */
+  top: 0; /* Stick to thevery top */
+  z-index: 1000; /* Stay above other content */
+  background-color: #111;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  display: flex; /* Flexbox container */
+  align-items: center; /* Vertical centering */
+  justify-content: space-between; /* Space logo | links | search */
+  gap: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* logo */
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  text-decoration: none;
+  color: white;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: #3b82f6; /* accent color */
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.75rem;
+}
+
+.nav-links a {
+  color: #e5e5e5;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+  color: #3b82f6;
+}
+
+/* Search Icon Button */
+.search-btn {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 0.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.search-btn:hover,
+.search-btn:focus {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.search-btn svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* ============== Demo Content (so we can scroll) =============== */
+.hero {
+  height: 60vh;
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  margin-bottom: 0.75rem;
+}
+
+.content {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+.content p {
+  margin-bottom: 1.25rem;
+  color: #444;
+}
+
+/* ============= Simple Responsive Adjustment ================ */
+@media (max-width: 640px) {
+  .navbar {
+    padding: 0.75rem 1rem;
+    gap: 1rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+  }
+
+  .nav-links a {
+    font-size: 0.9rem;
+  }
+}
