@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project 2 - Dropdown Navigation Menu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============ Dropdown Navigation ============= -->
+    <nav class="navbar">
+      <a href="#" class="logo">My<span>Site</span></a>
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="#"
+            >Product
+            <span class="dropdown-arrow">▼</span>
+          </a>
+          <ul class="dropdown">
+            <li><a href="#">Laptops</a></li>
+            <li><a href="#">Phones</a></li>
+            <li><a href="#">Tablets</a></li>
+            <li class="divider"></li>
+            <li><a href="#">Accessories</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="#"
+            >Services
+            <span class="dropdown-arrow">▼</span>
+          </a>
+          <ul class="dropdown">
+            <li><a href="#">Web Design</a></li>
+            <li><a href="#">Development</a></li>
+            <li><a href="#">Consulting</a></li>
+            <li class="divider"></li>
+            <li><a href="#">Support</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a href="#">Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- ============= Demo Content ============== -->
+    <section class="hero">
+      <div>
+        <h1>Dropdown Navigation</h1>
+        <p>Hover over "Products" or "Services" to see the dropdown</p>
+      </div>
+    </section>
+
+    <main class="content">
+      <p>
+        This is a basic dropdown navigation using only HTML and CSS. No
+        JavaScript is required.
+      </p>
+      <p>
+        The key techniques used are nested unordered lists, position: relative
+        on the parent, and position: absolute on the dropdown.
+      </p>
+      <p>Hover states control when the dropdown becomes visible.</p>
+    </main>
+  </body>
+</html>
