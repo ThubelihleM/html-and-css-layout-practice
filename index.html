@@ -3,35 +3,32 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HTML and CSS Layouts Projects</title>
+    <title>Coding Projects</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <nav class="navbar">
-      <h1>
-        <a href="./index.html">HTML and CSS <span>Layout Projects</span></a>
-      </h1>
-      <div class="search">
-        <form action="">
-          <input type="text" placeholder="Seach Project" />
-          <button>
-            <!-- Simple SVG search icon -->
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-              stroke-width="2"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-              />
-            </svg>
-          </button>
-        </form>
-      </div>
+      <a href="./index.html" class="logo">Coding<span>Projects</span></a>
+
+      <form>
+        <input type="text" placeholder="Seach Project" class="search-input"/>
+        <button class="search-btn">
+          <!-- Simple SVG search icon -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+            />
+          </svg>
+        </button>
+      </form>
     </nav>
     <main>
       <a href="./project-1-sticky-navigation/">Project 1: Sticky Navigation</a

@@ -19,6 +19,66 @@ body {
     "Helvetica Neue",
     sans-serif;
   line-height: 1.5;
-  background-color: #e5e5e5;
+  background-color: #f5fce9;
   color: #222;
+}
+
+/* =============== Navigation ================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #161f04;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* logo */
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  text-decoration: none;
+  color: white;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: #9de01f;
+}
+
+/* Search form */
+form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+/* TODO: search-input */
+
+form .search-btn {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 0.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+form .search-btn:hover,
+form .search-btn:focus {
+  background-color: #5e8712;
+}
+
+form .search-btn svg {
+  width: 22px;
+  height: 22px;
 }
